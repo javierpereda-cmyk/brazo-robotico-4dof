@@ -84,6 +84,5 @@ La detección de frutos por visión (modelo entrenado en Roboflow) se ejecutó c
 ## Autores
 
 - **Javier Pereda Rodríguez**: arquitectura ROS 2, control cinemático y firmware micro-ROS
-- **[Nombre de tu compañero/a]**: [su aporte]
+- **Carmen Flores**: Impresión y armado del prototipo, y conexionado eléctrico.
 
-Proyecto realizado en un equipo de curso de 4 integrantes.
